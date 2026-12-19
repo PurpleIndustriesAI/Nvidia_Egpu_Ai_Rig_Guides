@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "start",
+      "title": "Start and maintain",
+      "summary": "Use the guide and verify publication."
+    },
+    {
+      "id": "ampere",
+      "title": "Single RTX 3070 Ti",
+      "summary": "Start with Qwen3 and decide which larger models to skip or test."
+    }
+  ],
+  "documents": [
+    {
+      "path": "README.md",
+      "title": "Project overview",
+      "summary": "Start with this standalone guide snapshot.",
+      "category": "start",
+      "tags": [
+        "overview"
+      ]
+    },
+    {
+      "path": "START_HERE.md",
+      "title": "Start here",
+      "summary": "Choose the baseline, then verify operation.",
+      "category": "start",
+      "tags": [
+        "setup"
+      ]
+    },
+    {
+      "path": "Docs_Maintenance.md",
+      "title": "Documentation maintenance",
+      "summary": "Regenerate and audit the offline HTML outputs.",
+      "category": "start",
+      "tags": [
+        "documentation",
+        "audit"
+      ]
+    },
+    {
+      "path": "VERIFY.md",
+      "title": "Verify the docs",
+      "summary": "Check privacy, navigation and payload hashes.",
+      "category": "start",
+      "tags": [
+        "validation",
+        "audit"
+      ]
+    },
+    {
+      "path": "ROLLBACK.md",
+      "title": "Rollback",
+      "summary": "Stop only work scoped to the guide.",
+      "category": "start",
+      "tags": [
+        "recovery"
+      ]
+    },
+    {
+      "path": "RCA.md",
+      "title": "Why this snapshot is separate",
+      "summary": "Read the scope and history boundary.",
+      "category": "start",
+      "tags": [
+        "security",
+        "release"
+      ]
+    },
+    {
+      "path": "rtx3070ti/README.md",
+      "title": "RTX 3070 Ti decision table",
+      "summary": "Capacity, hardware notes and procedure.",
+      "category": "ampere",
+      "tags": [
+        "hardware",
+        "ampere"
+      ]
+    },
+    {
+      "path": "rtx3070ti/Qwen3_8B.md",
+      "title": "Qwen3 8B",
+      "summary": "Practical baseline using GGUF.",
+      "category": "ampere",
+      "tags": [
+        "qwen3",
+        "ampere"
+      ]
+    },
+    {
+      "path": "rtx3070ti/Qwen4_35B_A3B.md",
+      "title": "Qwen4 35B A3B",
+      "summary": "Hybrid inference experiment.",
+      "category": "ampere",
+      "tags": [
+        "qwen4",
+        "ampere"
+      ]
+    },
+    {
+      "path": "rtx3070ti/Muse_Glimmer_1_5.md",
+      "title": "Muse Glimmer 1.5",
+      "summary": "Dense offload and measurement.",
+      "category": "ampere",
+      "tags": [
+        "muse",
+        "ampere"
+      ]
+    },
+    {
+      "path": "rtx3070ti/DeepSeek_V4_1_Flash_1214.md",
+      "title": "DeepSeek V4.1 Flash 1214",
+      "summary": "No go decision and safer alternatives.",
+      "category": "ampere",
+      "tags": [
+        "deepseek",
+        "ampere"
+      ]
+    }
+  ]
+}

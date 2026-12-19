@@ -1,0 +1,1 @@
+No server starts automatically. Read START_HERE.md and rtx3070ti/Qwen3_8B.md for the optional local test commands. Keep existing model servers unchanged.

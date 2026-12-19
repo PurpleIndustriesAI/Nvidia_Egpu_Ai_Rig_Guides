@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Table of contents | NVIDIA eGPU AI Rig</title><style>*{box-sizing:border-box}body{margin:0;color:#edf0ff;background:#16182b;
+font:1rem/1.55 system-ui,sans-serif}main{max-width:76rem;margin:auto;padding:2rem 1rem}
+h1,h2,h3{line-height:1.2;color:#f7edff}h1{font-size:clamp(2rem,5vw,3.4rem)}
+a{color:#baf3ee;text-underline-offset:.17em}a:focus-visible{outline:.18rem solid #ffce77}
+nav,article,.legend{border:1px solid #66627d;border-radius:.75rem;padding:1rem;background:#22243c}
+nav ul,.legend ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-left:1.25rem}
+article{margin:.65rem 0}article p{margin:.35rem 0}small,.note{color:#ddd8ec}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.5rem 0 0}
+.tags li{background:#3e375a;border-radius:1rem;padding:.1rem .55rem;font-size:.87rem}
+.map{list-style:none;padding-left:.5rem}.map>li{border-left:.2rem solid #c9a8ff;
+margin:.7rem 0;padding:.2rem .8rem}.map ul{margin:.35rem 0 .7rem;padding-left:1.4rem}
+code{overflow-wrap:anywhere}footer{border-top:1px solid #66627d;padding:1rem 0;margin-top:2rem}
+@media(prefers-color-scheme:light){body{background:#fcfaff;color:#262335}h1,h2,h3{color:#302145}
+a{color:#08554d}nav,article,.legend{background:#f4ecff;border-color:#9a8dac}
+.tags li{background:#e8dcfa}small,.note{color:#4e425a}}</style></head>
+<body><main><header><p>NVIDIA eGPU AI Rig / Documentation</p><h1>Table of contents</h1>
+<p>Pick a workflow, then browse by topic or tag.</p></header>
+<nav aria-label="Table of contents"><h2>Contents</h2><ul><li><a href="Mind_Map.html">Mind map</a></li><li><a href="#start">Start and maintain</a></li><li><a href="#ampere">Single RTX 3070 Ti</a></li><li><a href="#tag_index">Tag index</a></li></ul></nav>
+<section id="start"><h2>Start and maintain</h2><p>Use the guide and verify publication.</p>
+<article><h3><a href="README.md">Project overview</a></h3><p>Start with this standalone guide snapshot.</p><ul class="tags"><li><a href="#tag_overview">overview</a></li></ul></article>
+<article><h3><a href="START_HERE.md">Start here</a></h3><p>Choose the baseline, then verify operation.</p><ul class="tags"><li><a href="#tag_setup">setup</a></li></ul></article>
+<article><h3><a href="Docs_Maintenance.md">Documentation maintenance</a></h3><p>Regenerate and audit the offline HTML outputs.</p><ul class="tags"><li><a href="#tag_documentation">documentation</a></li><li><a href="#tag_audit">audit</a></li></ul></article>
+<article><h3><a href="VERIFY.md">Verify the docs</a></h3><p>Check privacy, navigation and payload hashes.</p><ul class="tags"><li><a href="#tag_validation">validation</a></li><li><a href="#tag_audit">audit</a></li></ul></article>
+<article><h3><a href="ROLLBACK.md">Rollback</a></h3><p>Stop only work scoped to the guide.</p><ul class="tags"><li><a href="#tag_recovery">recovery</a></li></ul></article>
+<article><h3><a href="RCA.md">Why this snapshot is separate</a></h3><p>Read the scope and history boundary.</p><ul class="tags"><li><a href="#tag_security">security</a></li><li><a href="#tag_release">release</a></li></ul></article>
+</section>
+<section id="ampere"><h2>Single RTX 3070 Ti</h2><p>Start with Qwen3 and decide which larger models to skip or test.</p>
+<article><h3><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></h3><p>Capacity, hardware notes and procedure.</p><ul class="tags"><li><a href="#tag_hardware">hardware</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
+<article><h3><a href="rtx3070ti/Qwen3_8B.md">Qwen3 8B</a></h3><p>Practical baseline using GGUF.</p><ul class="tags"><li><a href="#tag_qwen3">qwen3</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
+<article><h3><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></h3><p>Hybrid inference experiment.</p><ul class="tags"><li><a href="#tag_qwen4">qwen4</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
+<article><h3><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></h3><p>Dense offload and measurement.</p><ul class="tags"><li><a href="#tag_muse">muse</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
+<article><h3><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></h3><p>No go decision and safer alternatives.</p><ul class="tags"><li><a href="#tag_deepseek">deepseek</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
+</section>
+<section id="tag_index"><h2>Tag index</h2><div class="legend"><ul><li><a href="#tag_ampere">ampere</a></li><li><a href="#tag_audit">audit</a></li><li><a href="#tag_deepseek">deepseek</a></li><li><a href="#tag_documentation">documentation</a></li><li><a href="#tag_hardware">hardware</a></li><li><a href="#tag_muse">muse</a></li><li><a href="#tag_overview">overview</a></li><li><a href="#tag_qwen3">qwen3</a></li><li><a href="#tag_qwen4">qwen4</a></li><li><a href="#tag_recovery">recovery</a></li><li><a href="#tag_release">release</a></li><li><a href="#tag_security">security</a></li><li><a href="#tag_setup">setup</a></li><li><a href="#tag_validation">validation</a></li></ul></div>
+<h3 id="tag_ampere">ampere</h3><ul><li><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></li><li><a href="rtx3070ti/Qwen3_8B.md">Qwen3 8B</a></li><li><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></li><li><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></li><li><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></li></ul>
+<h3 id="tag_audit">audit</h3><ul><li><a href="Docs_Maintenance.md">Documentation maintenance</a></li><li><a href="VERIFY.md">Verify the docs</a></li></ul>
+<h3 id="tag_deepseek">deepseek</h3><ul><li><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></li></ul>
+<h3 id="tag_documentation">documentation</h3><ul><li><a href="Docs_Maintenance.md">Documentation maintenance</a></li></ul>
+<h3 id="tag_hardware">hardware</h3><ul><li><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></li></ul>
+<h3 id="tag_muse">muse</h3><ul><li><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></li></ul>
+<h3 id="tag_overview">overview</h3><ul><li><a href="README.md">Project overview</a></li></ul>
+<h3 id="tag_qwen3">qwen3</h3><ul><li><a href="rtx3070ti/Qwen3_8B.md">Qwen3 8B</a></li></ul>
+<h3 id="tag_qwen4">qwen4</h3><ul><li><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></li></ul>
+<h3 id="tag_recovery">recovery</h3><ul><li><a href="ROLLBACK.md">Rollback</a></li></ul>
+<h3 id="tag_release">release</h3><ul><li><a href="RCA.md">Why this snapshot is separate</a></li></ul>
+<h3 id="tag_security">security</h3><ul><li><a href="RCA.md">Why this snapshot is separate</a></li></ul>
+<h3 id="tag_setup">setup</h3><ul><li><a href="START_HERE.md">Start here</a></li></ul>
+<h3 id="tag_validation">validation</h3><ul><li><a href="VERIFY.md">Verify the docs</a></li></ul>
+</section>
+<footer><p>11 cataloged documents. This generated page has no network or script dependencies.</p>
+<p>Source digest: <code>a819d62c88132e89e007a29b821b093299ad696ff83b57d6cdccb38db557fa58</code></p>
+<p>Regenerate with <code>python Build_Docs.py --write</code>. Audit with
+<code>python Build_Docs.py --check</code>. Read <a href="Docs_Maintenance.md">Documentation maintenance</a>.</p>
+</footer></main></body></html>

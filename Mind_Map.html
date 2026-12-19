@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mind map | NVIDIA eGPU AI Rig</title><style>*{box-sizing:border-box}body{margin:0;color:#edf0ff;background:#16182b;
+font:1rem/1.55 system-ui,sans-serif}main{max-width:76rem;margin:auto;padding:2rem 1rem}
+h1,h2,h3{line-height:1.2;color:#f7edff}h1{font-size:clamp(2rem,5vw,3.4rem)}
+a{color:#baf3ee;text-underline-offset:.17em}a:focus-visible{outline:.18rem solid #ffce77}
+nav,article,.legend{border:1px solid #66627d;border-radius:.75rem;padding:1rem;background:#22243c}
+nav ul,.legend ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-left:1.25rem}
+article{margin:.65rem 0}article p{margin:.35rem 0}small,.note{color:#ddd8ec}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.5rem 0 0}
+.tags li{background:#3e375a;border-radius:1rem;padding:.1rem .55rem;font-size:.87rem}
+.map{list-style:none;padding-left:.5rem}.map>li{border-left:.2rem solid #c9a8ff;
+margin:.7rem 0;padding:.2rem .8rem}.map ul{margin:.35rem 0 .7rem;padding-left:1.4rem}
+code{overflow-wrap:anywhere}footer{border-top:1px solid #66627d;padding:1rem 0;margin-top:2rem}
+@media(prefers-color-scheme:light){body{background:#fcfaff;color:#262335}h1,h2,h3{color:#302145}
+a{color:#08554d}nav,article,.legend{background:#f4ecff;border-color:#9a8dac}
+.tags li{background:#e8dcfa}small,.note{color:#4e425a}}</style></head>
+<body><main><header><p>NVIDIA eGPU AI Rig / Documentation</p><h1>Mind map</h1>
+<p>Follow a branch from the rig to the guides for that decision.</p></header>
+<nav aria-label="Documentation navigation"><ul><li><a href="Index.html">HTML table of contents</a></li></ul></nav><h2>eGPU AI Rig map</h2><ul class="map">
+<li><h3>Start and maintain</h3><p>Use the guide and verify publication.</p><ul>
+<li><a href="README.md">Project overview</a></li>
+<li><a href="START_HERE.md">Start here</a></li>
+<li><a href="Docs_Maintenance.md">Documentation maintenance</a></li>
+<li><a href="VERIFY.md">Verify the docs</a></li>
+<li><a href="ROLLBACK.md">Rollback</a></li>
+<li><a href="RCA.md">Why this snapshot is separate</a></li>
+</ul></li>
+<li><h3>Single RTX 3070 Ti</h3><p>Start with Qwen3 and decide which larger models to skip or test.</p><ul>
+<li><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></li>
+<li><a href="rtx3070ti/Qwen3_8B.md">Qwen3 8B</a></li>
+<li><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></li>
+<li><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></li>
+<li><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></li>
+</ul></li>
+</ul>
+<footer><p>11 cataloged documents. This generated page has no network or script dependencies.</p>
+<p>Source digest: <code>a819d62c88132e89e007a29b821b093299ad696ff83b57d6cdccb38db557fa58</code></p>
+<p>Regenerate with <code>python Build_Docs.py --write</code>. Audit with
+<code>python Build_Docs.py --check</code>. Read <a href="Docs_Maintenance.md">Documentation maintenance</a>.</p>
+</footer></main></body></html>
