@@ -10,6 +10,11 @@
       "id": "ampere",
       "title": "Single RTX 3070 Ti",
       "summary": "Start with Qwen3 and decide which larger models to skip or test."
+    },
+    {
+      "id": "research",
+      "title": "Research and compatibility",
+      "summary": "Review publisher measurements, constraints and unsupported modes."
     }
   ],
   "documents": [
@@ -118,6 +123,20 @@
       "tags": [
         "deepseek",
         "ampere"
+      ]
+    },
+    {
+      "path": "Research_LLM_ASM.md",
+      "title": "llm.asm benchmark research",
+      "summary": "Compare publisher figures, generic hardware, license restrictions and research limitations.",
+      "category": "research",
+      "tags": [
+        "benchmark",
+        "qwen4",
+        "hardware",
+        "egpu",
+        "license",
+        "research"
       ]
     }
   ]

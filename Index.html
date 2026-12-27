@@ -18,7 +18,7 @@ a{color:#08554d}nav,article,.legend{background:#f4ecff;border-color:#9a8dac}
 .tags li{background:#e8dcfa}small,.note{color:#4e425a}}</style></head>
 <body><main><header><p>NVIDIA eGPU AI Rig / Documentation</p><h1>Table of contents</h1>
 <p>Pick a workflow, then browse by topic or tag.</p></header>
-<nav aria-label="Table of contents"><h2>Contents</h2><ul><li><a href="Mind_Map.html">Mind map</a></li><li><a href="#start">Start and maintain</a></li><li><a href="#ampere">Single RTX 3070 Ti</a></li><li><a href="#tag_index">Tag index</a></li></ul></nav>
+<nav aria-label="Table of contents"><h2>Contents</h2><ul><li><a href="Mind_Map.html">Mind map</a></li><li><a href="#start">Start and maintain</a></li><li><a href="#ampere">Single RTX 3070 Ti</a></li><li><a href="#research">Research and compatibility</a></li><li><a href="#tag_index">Tag index</a></li></ul></nav>
 <section id="start"><h2>Start and maintain</h2><p>Use the guide and verify publication.</p>
 <article><h3><a href="README.md">Project overview</a></h3><p>Start with this standalone guide snapshot.</p><ul class="tags"><li><a href="#tag_overview">overview</a></li></ul></article>
 <article><h3><a href="START_HERE.md">Start here</a></h3><p>Choose the baseline, then verify operation.</p><ul class="tags"><li><a href="#tag_setup">setup</a></li></ul></article>
@@ -34,24 +34,31 @@ a{color:#08554d}nav,article,.legend{background:#f4ecff;border-color:#9a8dac}
 <article><h3><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></h3><p>Dense offload and measurement.</p><ul class="tags"><li><a href="#tag_muse">muse</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
 <article><h3><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></h3><p>No go decision and safer alternatives.</p><ul class="tags"><li><a href="#tag_deepseek">deepseek</a></li><li><a href="#tag_ampere">ampere</a></li></ul></article>
 </section>
-<section id="tag_index"><h2>Tag index</h2><div class="legend"><ul><li><a href="#tag_ampere">ampere</a></li><li><a href="#tag_audit">audit</a></li><li><a href="#tag_deepseek">deepseek</a></li><li><a href="#tag_documentation">documentation</a></li><li><a href="#tag_hardware">hardware</a></li><li><a href="#tag_muse">muse</a></li><li><a href="#tag_overview">overview</a></li><li><a href="#tag_qwen3">qwen3</a></li><li><a href="#tag_qwen4">qwen4</a></li><li><a href="#tag_recovery">recovery</a></li><li><a href="#tag_release">release</a></li><li><a href="#tag_security">security</a></li><li><a href="#tag_setup">setup</a></li><li><a href="#tag_validation">validation</a></li></ul></div>
+<section id="research"><h2>Research and compatibility</h2><p>Review publisher measurements, constraints and unsupported modes.</p>
+<article><h3><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></h3><p>Compare publisher figures, generic hardware, license restrictions and research limitations.</p><ul class="tags"><li><a href="#tag_benchmark">benchmark</a></li><li><a href="#tag_qwen4">qwen4</a></li><li><a href="#tag_hardware">hardware</a></li><li><a href="#tag_egpu">egpu</a></li><li><a href="#tag_license">license</a></li><li><a href="#tag_research">research</a></li></ul></article>
+</section>
+<section id="tag_index"><h2>Tag index</h2><div class="legend"><ul><li><a href="#tag_ampere">ampere</a></li><li><a href="#tag_audit">audit</a></li><li><a href="#tag_benchmark">benchmark</a></li><li><a href="#tag_deepseek">deepseek</a></li><li><a href="#tag_documentation">documentation</a></li><li><a href="#tag_egpu">egpu</a></li><li><a href="#tag_hardware">hardware</a></li><li><a href="#tag_license">license</a></li><li><a href="#tag_muse">muse</a></li><li><a href="#tag_overview">overview</a></li><li><a href="#tag_qwen3">qwen3</a></li><li><a href="#tag_qwen4">qwen4</a></li><li><a href="#tag_recovery">recovery</a></li><li><a href="#tag_release">release</a></li><li><a href="#tag_research">research</a></li><li><a href="#tag_security">security</a></li><li><a href="#tag_setup">setup</a></li><li><a href="#tag_validation">validation</a></li></ul></div>
 <h3 id="tag_ampere">ampere</h3><ul><li><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></li><li><a href="rtx3070ti/Qwen3_8B.md">Qwen3 8B</a></li><li><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></li><li><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></li><li><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></li></ul>
 <h3 id="tag_audit">audit</h3><ul><li><a href="Docs_Maintenance.md">Documentation maintenance</a></li><li><a href="VERIFY.md">Verify the docs</a></li></ul>
+<h3 id="tag_benchmark">benchmark</h3><ul><li><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></li></ul>
 <h3 id="tag_deepseek">deepseek</h3><ul><li><a href="rtx3070ti/DeepSeek_V4_1_Flash_1214.md">DeepSeek V4.1 Flash 1214</a></li></ul>
 <h3 id="tag_documentation">documentation</h3><ul><li><a href="Docs_Maintenance.md">Documentation maintenance</a></li></ul>
-<h3 id="tag_hardware">hardware</h3><ul><li><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></li></ul>
+<h3 id="tag_egpu">egpu</h3><ul><li><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></li></ul>
+<h3 id="tag_hardware">hardware</h3><ul><li><a href="rtx3070ti/README.md">RTX 3070 Ti decision table</a></li><li><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></li></ul>
+<h3 id="tag_license">license</h3><ul><li><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></li></ul>
 <h3 id="tag_muse">muse</h3><ul><li><a href="rtx3070ti/Muse_Glimmer_1_5.md">Muse Glimmer 1.5</a></li></ul>
 <h3 id="tag_overview">overview</h3><ul><li><a href="README.md">Project overview</a></li></ul>
 <h3 id="tag_qwen3">qwen3</h3><ul><li><a href="rtx3070ti/Qwen3_8B.md">Qwen3 8B</a></li></ul>
-<h3 id="tag_qwen4">qwen4</h3><ul><li><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></li></ul>
+<h3 id="tag_qwen4">qwen4</h3><ul><li><a href="rtx3070ti/Qwen4_35B_A3B.md">Qwen4 35B A3B</a></li><li><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></li></ul>
 <h3 id="tag_recovery">recovery</h3><ul><li><a href="ROLLBACK.md">Rollback</a></li></ul>
 <h3 id="tag_release">release</h3><ul><li><a href="RCA.md">Why this snapshot is separate</a></li></ul>
+<h3 id="tag_research">research</h3><ul><li><a href="Research_LLM_ASM.md">llm.asm benchmark research</a></li></ul>
 <h3 id="tag_security">security</h3><ul><li><a href="RCA.md">Why this snapshot is separate</a></li></ul>
 <h3 id="tag_setup">setup</h3><ul><li><a href="START_HERE.md">Start here</a></li></ul>
 <h3 id="tag_validation">validation</h3><ul><li><a href="VERIFY.md">Verify the docs</a></li></ul>
 </section>
-<footer><p>11 cataloged documents. This generated page has no network or script dependencies.</p>
-<p>Source digest: <code>a819d62c88132e89e007a29b821b093299ad696ff83b57d6cdccb38db557fa58</code></p>
+<footer><p>12 cataloged documents. This generated page has no network or script dependencies.</p>
+<p>Source digest: <code>2e3eaa6f6fa4928037de8bc09e5ec157bd2c1b2b213fd3db0caa561e2769cb45</code></p>
 <p>Regenerate with <code>python Build_Docs.py --write</code>. Audit with
 <code>python Build_Docs.py --check</code>. Read <a href="Docs_Maintenance.md">Documentation maintenance</a>.</p>
 </footer></main></body></html>
