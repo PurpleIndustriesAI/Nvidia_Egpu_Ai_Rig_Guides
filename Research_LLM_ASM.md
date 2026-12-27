@@ -56,6 +56,10 @@ Qwen 4 35B implementation guidance: maintain a read-only structured comparison w
 
 Wiki navigation: [Start here](START_HERE.md), [HTML index](Index.html), [mind map](Mind_Map.html). Research branch: source provenance → model and hardware → measurement type → comparable conditions → limitations and review. These are documentation only, not a release or installation.
 
+## Additional social source
+
+[Instagram reel by @asharasjad](https://www.instagram.com/asharasjad/reel/Dhb4F8PxG2N/) was reviewed directly in the public browser on December 26, 2026 at approximately 7:55 PM Pacific. Instagram displayed December 26 and a relative age of 54 minutes, suggesting publication around 7 PM Pacific; exact timestamp unavailable. The caption describes the RTX 3090 booting directly into Qwen4 35B with llm.asm rather than Windows or Linux. It does not provide an independently reproducible benchmark or a new verified hardware acceptance. A comment reported RTX 5090 operation, which is anecdotal and distinct from the documented upstream measurements. No runtime installation or boot changes were performed.
+
 ## Primary sources
 
 - [Pinned upstream overview](https://github.com/alesha-pro/llm.asm/blob/5ee4205c1a4db3755daa1fddc59aa2cd214c16a8/README.md)
