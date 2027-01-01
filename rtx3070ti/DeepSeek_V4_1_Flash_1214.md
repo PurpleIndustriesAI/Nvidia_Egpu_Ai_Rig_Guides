@@ -4,13 +4,19 @@ Do not download the full model or launch it on a single RTX 3070 Ti for this pro
 
 Do not run a model download or a server as a hardware check. Verify hardware and current disk headroom read only instead:
 
-Windows:
+## Table of contents
+
+* [Windows](#windows)
+* [Linux](#linux)
+* [Shared setup](README.md)
+
+## Windows
 ```powershell
 nvidia-smi --query-gpu=name,memory.total,memory.free --format=csv
 Get-PSDrive -PSProvider FileSystem | Select-Object Name,Free
 ```
 
-Linux:
+## Linux
 ```sh
 nvidia-smi --query-gpu=name,memory.total,memory.free --format=csv
 df -h .

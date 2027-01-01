@@ -4,12 +4,18 @@ Use the official [Qwen3 8B GGUF model card](https://huggingface.co/Qwen/Qwen3-8B
 
 In the extracted engine folder, use the version and CUDA device checks from the shared setup, put the verified GGUF in `./models`, and run:
 
-Windows:
+## Table of contents
+
+* [Windows](#windows)
+* [Linux](#linux)
+* [Shared setup](README.md)
+
+## Windows
 ```powershell
 .\llama-cli.exe -m .\models\Qwen3-8B-Q4_K_M.gguf --device CUDA0 -ngl 99 -c 4096 -n 128 -st -p "/no_think Reply with exactly READY."
 ```
 
-Linux:
+## Linux
 ```sh
 ./llama-cli -m ./models/Qwen3-8B-Q4_K_M.gguf --device CUDA0 -ngl 99 -c 4096 -n 128 -st -p '/no_think Reply with exactly READY.'
 ```

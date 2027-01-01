@@ -11,6 +11,14 @@ Start with [Qwen3 8B](Qwen3_8B.md). It is the practical fit. [Qwen4 35B A3B](Qwe
 
 GB is decimal download size; GiB is binary memory. Neither figure includes runtime buffers, display usage or other apps. The [desktop RTX 3070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/) uses GDDR6X. The [laptop RTX 3070 Ti](https://www.nvidia.com/en-us/geforce/laptops/compare/30-series/) uses GDDR6, with OEM power and cooling limits. Both have 8 GB listed graphics memory; similar capacity does not mean equal speed. If this is a desktop card in an eGPU enclosure, the link may also limit hybrid performance. Do not infer a specific speed from model or card names.
 
+## Table of contents
+
+* [Common setup and evidence](#common-setup-and-evidence)
+* [Qwen3 8B baseline](Qwen3_8B.md)
+* [Qwen4 35B A3B](Qwen4_35B_A3B.md)
+* [Muse Glimmer 1.5](Muse_Glimmer_1_5.md)
+* [DeepSeek V4.1 Flash 1214](DeepSeek_V4_1_Flash_1214.md)
+
 ## Common setup and evidence
 
 Install or use only a reviewed [llama.cpp b13489 release](https://github.com/ggml-org/llama.cpp/releases/tag/b13489) or a later build whose support you verify. Pick the listing for your actual OS and NVIDIA CUDA backend. Windows binaries and matching CUDA dependencies go together; Linux can instead build from the [upstream build instructions](https://github.com/ggml-org/llama.cpp/blob/b13489/docs/build.md). A working NVIDIA driver stays in place unless independently authorized. Use one model, one request, one desktop GPU and `4096` context. Keep any existing serving stack separate. Do not publish a test port. Place the model files under `./models` relative to the directory containing the llama.cpp executables, or adjust the quoted paths explicitly.

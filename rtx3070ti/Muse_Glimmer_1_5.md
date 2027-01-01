@@ -4,12 +4,18 @@
 
 Follow [shared setup](README.md) and use the reviewed engine with Muse support. Keep the first trial text only. Put the verified file in `./models`, and do not use the Qwen `--cpu-moe` flag on dense Muse.
 
-Windows:
+## Table of contents
+
+* [Windows](#windows)
+* [Linux](#linux)
+* [Shared setup](README.md)
+
+## Windows
 ```powershell
 .\llama-cli.exe -m .\models\Muse-Glimmer-1.5-30B-UD-IQ3_XXS.gguf --device CUDA0 --fit on --fit-target 1536 -c 4096 -b 256 -ub 128 -n 128 -st -p "Input: Test A passed; test B failed. Return only JSON with passed and failed."
 ```
 
-Linux:
+## Linux
 ```sh
 ./llama-cli -m ./models/Muse-Glimmer-1.5-30B-UD-IQ3_XXS.gguf --device CUDA0 --fit on --fit-target 1536 -c 4096 -b 256 -ub 128 -n 128 -st -p 'Input: Test A passed; test B failed. Return only JSON with passed and failed.'
 ```

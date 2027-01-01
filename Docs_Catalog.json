@@ -19,7 +19,8 @@
       "summary": "Start with this standalone guide snapshot.",
       "category": "start",
       "tags": [
-        "overview"
+        "overview",
+        "table_of_contents"
       ]
     },
     {
@@ -77,7 +78,8 @@
       "category": "ampere",
       "tags": [
         "hardware",
-        "ampere"
+        "ampere",
+        "table_of_contents"
       ]
     },
     {
@@ -87,7 +89,8 @@
       "category": "ampere",
       "tags": [
         "qwen3",
-        "ampere"
+        "ampere",
+        "table_of_contents"
       ]
     },
     {
@@ -97,7 +100,8 @@
       "category": "ampere",
       "tags": [
         "qwen4",
-        "ampere"
+        "ampere",
+        "table_of_contents"
       ]
     },
     {
@@ -107,7 +111,8 @@
       "category": "ampere",
       "tags": [
         "muse",
-        "ampere"
+        "ampere",
+        "table_of_contents"
       ]
     },
     {
@@ -117,8 +122,14 @@
       "category": "ampere",
       "tags": [
         "deepseek",
-        "ampere"
+        "ampere",
+        "table_of_contents"
       ]
     }
-  ]
+  ],
+  "editorial_revision": {
+    "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+    "date": "2027-01-01",
+    "scope": "Linked navigation and regenerated catalog"
+  }
 }

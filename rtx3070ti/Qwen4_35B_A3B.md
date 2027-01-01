@@ -4,13 +4,19 @@
 
 Use a [llama.cpp build supporting Qwen4](https://github.com/ggml-org/llama.cpp/releases/tag/b13489), verify device and file hashes, then use CPU experts, one request and 4096 context. Keep the initial vision and speculative sidecars out of the test.
 
-Windows:
+## Table of contents
+
+* [Windows](#windows)
+* [Linux](#linux)
+* [Shared setup](README.md)
+
+## Windows
 ```powershell
 $model = ".\models\Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf"
 .\llama-cli.exe -m $model --device CUDA0 --cpu-moe --fit on --fit-target 1536 -c 4096 -b 256 -ub 128 -n 128 -st -p "Input: Run A loaded. Run B failed. Return only JSON with loaded_run and failed_run."
 ```
 
-Linux:
+## Linux
 ```sh
 model='./models/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf'
 ./llama-cli -m "$model" --device CUDA0 --cpu-moe --fit on --fit-target 1536 -c 4096 -b 256 -ub 128 -n 128 -st -p 'Input: Run A loaded. Run B failed. Return only JSON with loaded_run and failed_run.'
